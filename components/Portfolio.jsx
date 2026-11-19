@@ -19,6 +19,7 @@ const projects = [
     number: '02', category: 'Data Analytics', title: 'Online Retail Analytics & RFM',
     description: 'Analyzed 541,909 retail invoice records, cleaned data, and used RFM customer segmentation with SQL, Python, and Power BI dashboards.',
     tags: ['Python', 'SQL', 'Power BI', 'MySQL', 'Excel'],
+    repositoryUrl: 'https://github.com/ramiditulasi/ONLINE-RETAIL-Business-and-Analytics',
   },
   {
     number: '03', category: 'Android & Cloud', title: 'Surplus Food Donation App',
@@ -29,6 +30,7 @@ const projects = [
     number: '04', category: 'Healthcare AI Prototype', title: 'Medical Image Detection & NLP Chatbot',
     description: 'Prototyped medical-image classification and paired it with an interactive NLP chatbot backed by Flask.',
     tags: ['Python', 'Flask', 'Machine Learning', 'NLP'],
+    repositoryUrl: 'https://github.com/AdvaithMahendrakar12/ai-healthcare-system-',
   },
   {
     number: '05', category: 'Productivity', title: 'DevTrack Task Manager',
@@ -125,9 +127,10 @@ export function HomePage() {
         <div className="github-dashboard"><header className="github-header"><div><p className="section-kicker">Developer profile</p><h2 id="github-title">GitHub<span>.</span></h2><p>Code, experiments, and projects by {profile.name}.</p></div><a className="button button-primary" href={profile.github} target="_blank" rel="noreferrer">Visit my GitHub <span>↗</span></a></header>
           <div className="github-tiles" aria-label="GitHub projects">
             <a className="github-tile tile-fraud" href="#projects"><span className="tile-index">01 / MACHINE LEARNING</span><span className="tile-art art-orbit" aria-hidden="true">◎</span><strong>Credit Card<br/>Fraud Detection</strong><span className="tile-tags">Python · FastAPI · ML</span><span className="tile-arrow">↗</span></a>
-            <a className="github-tile tile-retail" href="#projects"><span className="tile-index">02 / DATA ANALYTICS</span><span className="tile-art art-chart" aria-hidden="true"><b/><b/><b/><b/><b/><b/></span><strong>Online Retail<br/>Analytics &amp; RFM</strong><span className="tile-tags">SQL · Python · Power BI</span><span className="tile-arrow">↗</span></a>
+            <a className="github-tile tile-retail" href="https://github.com/ramiditulasi/ONLINE-RETAIL-Business-and-Analytics" target="_blank" rel="noreferrer"><span className="tile-index">02 / DATA ANALYTICS</span><span className="tile-art art-chart" aria-hidden="true"><b/><b/><b/><b/><b/><b/></span><strong>Online Retail<br/>Analytics &amp; RFM</strong><span className="tile-tags">SQL · Python · Power BI</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-donation" href="#projects"><span className="tile-index">03 / ANDROID &amp; CLOUD</span><span className="tile-art art-pin" aria-hidden="true">⌖</span><strong>Surplus Food<br/>Donation App</strong><span className="tile-tags">Java · Firebase · Maps</span><span className="tile-arrow">↗</span></a>
-            <a className="github-tile tile-health" href="#projects"><span className="tile-index">04 / HEALTHCARE AI</span><span className="tile-art art-cross" aria-hidden="true">＋</span><strong>Medical Image Detection<br/>&amp; NLP Chatbot</strong><span className="tile-tags">Python · Flask · NLP</span><span className="tile-arrow">↗</span></a>
+            <a className="github-tile tile-health" href="https://github.com/AdvaithMahendrakar12/ai-healthcare-system-" target="_blank" rel="noreferrer"><span className="tile-index">04 / HEALTHCARE AI</span><span className="tile-art art-cross" aria-hidden="true">＋</span><strong>Medical Image Detection<br/>&amp; NLP Chatbot</strong><span className="tile-tags">Python · Flask · NLP</span><span className="tile-arrow">↗</span></a>
+            <a className="github-tile tile-devtrack" href="https://github.com/ramiditulasi/devtrack" target="_blank" rel="noreferrer"><span className="tile-index">05 / PRODUCTIVITY</span><span className="tile-art art-devtrack" aria-hidden="true">✓</span><strong>DevTrack<br/>Task Manager</strong><span className="tile-tags">TypeScript · Email Reminders</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-profile" href={profile.github} target="_blank" rel="noreferrer"><span className="tile-index">PROFILE</span><span className="github-mark" aria-hidden="true">◉</span><strong>Browse repositories<br/>and source code</strong><span className="tile-tags">github.com/ramiditulasi</span><span className="tile-arrow">↗</span></a>
             <div className="github-tile tile-languages"><span className="tile-index">TOOLKIT</span><strong>Languages &amp; tools</strong><div className="language-chips">{['Python','Java','JavaScript','SQL','React','FastAPI','Firebase','Power BI'].map((tool) => <span key={tool}>{tool}</span>)}</div></div>
           </div>
