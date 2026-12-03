@@ -45,6 +45,7 @@ const projects = [
     description: 'Built a menswear store with a customer portal and admin panel: Supabase auth with email verification, stock-safe checkout that prevents overselling, live order tracking, and email notifications for every order update.',
     tags: ['Next.js', 'NestJS', 'TypeScript', 'Supabase', 'Nodemailer'],
     repositoryUrl: 'https://github.com/ramiditulasi/ONLINE-RETAIL-Business-',
+    liveUrl: 'https://gentry-shop.vercel.app/admin/orders',
   },
 ];
 
