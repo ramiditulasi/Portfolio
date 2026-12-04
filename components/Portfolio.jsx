@@ -59,6 +59,12 @@ const projects = [
     tags: ['Python', 'NLP', 'scikit-learn', 'FastAPI', 'TF-IDF'],
     repositoryUrl: 'https://github.com/ramiditulasi/SMS-Spam-Detector',
   },
+  {
+    number: '09', category: 'Computer Vision', title: 'Fashion-MNIST Image Classification',
+    description: 'Compared pixel-based logistic regression, HOG + SVM, a small CNN, and ResNet18 transfer learning on 70,000 Fashion-MNIST images. ResNet18 reached 94.8% test accuracy (vs 84.3% for the baseline), and the CNN is served through a FastAPI service with a web UI for image upload.',
+    tags: ['Python', 'PyTorch', 'Computer Vision', 'CNN', 'FastAPI'],
+    repositoryUrl: 'https://github.com/ramiditulasi/Fashion-MNIST-Computer-Vision-Image-Classification',
+  },
 ];
 
 function AppLink({ to, children, ...props }) {
@@ -154,6 +160,7 @@ export function HomePage() {
             <a className="github-tile tile-store" href="https://github.com/ramiditulasi/ONLINE-RETAIL-Business-" target="_blank" rel="noreferrer"><span className="tile-index">06 / E-COMMERCE</span><span className="tile-art art-store" aria-hidden="true">🛍</span><strong>E-Commerce Men’s<br/>Online Shopping Store</strong><span className="tile-tags">Next.js · NestJS · Supabase</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-insurance" href="https://github.com/ramiditulasi/Medical-Insurance-Charge-Estimator" target="_blank" rel="noreferrer"><span className="tile-index">07 / ML REGRESSION</span><span className="tile-art art-insurance" aria-hidden="true">📈</span><strong>Medical Insurance<br/>Charge Estimator</strong><span className="tile-tags">Python · FastAPI · scikit-learn</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-spam" href="https://github.com/ramiditulasi/SMS-Spam-Detector" target="_blank" rel="noreferrer"><span className="tile-index">08 / NLP</span><span className="tile-art art-spam" aria-hidden="true">✉</span><strong>SMS Spam<br/>Detector</strong><span className="tile-tags">Python · NLP · FastAPI</span><span className="tile-arrow">↗</span></a>
+            <a className="github-tile tile-vision" href="https://github.com/ramiditulasi/Fashion-MNIST-Computer-Vision-Image-Classification" target="_blank" rel="noreferrer"><span className="tile-index">09 / COMPUTER VISION</span><span className="tile-art art-vision" aria-hidden="true">👕</span><strong>Fashion-MNIST<br/>Image Classification</strong><span className="tile-tags">Python · PyTorch · CNN</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-profile" href={profile.github} target="_blank" rel="noreferrer"><span className="tile-index">PROFILE</span><span className="github-mark" aria-hidden="true">◉</span><strong>Browse repositories<br/>and source code</strong><span className="tile-tags">github.com/ramiditulasi</span><span className="tile-arrow">↗</span></a>
             <div className="github-tile tile-languages"><span className="tile-index">TOOLKIT</span><strong>Languages &amp; tools</strong><div className="language-chips">{['Python','Java','JavaScript','SQL','React','FastAPI','Firebase','Power BI'].map((tool) => <span key={tool}>{tool}</span>)}</div></div>
           </div>

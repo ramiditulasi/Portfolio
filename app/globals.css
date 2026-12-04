@@ -624,6 +624,8 @@ a.github-tile:hover { z-index: 1; transform: translateY(-3px); border-color: rgb
 .art-insurance { top: 24px; right: 38px; font-size: 6.5rem; line-height: 1; }
 .tile-spam { grid-column: span 2; background: radial-gradient(circle at 82% 25%, #d1893d, transparent 37%), linear-gradient(140deg, #4a2c14, #15151d 72%); }
 .art-spam { top: 20px; right: 38px; font-size: 6.5rem; line-height: 1; color: #ffd9a0; }
+.tile-vision { grid-column: span 2; background: radial-gradient(circle at 82% 25%, #3dd1b4, transparent 37%), linear-gradient(140deg, #134a44, #15151d 72%); }
+.art-vision { top: 24px; right: 38px; font-size: 6.5rem; line-height: 1; }
 .art-devtrack { top: 24px; right: 28px; color: #9bf0bf; font-size: 6rem; font-weight: 800; line-height: 1; }
 .tile-profile { grid-column: span 2; background: linear-gradient(125deg, #193252, #11151c 78%); }
 .github-mark { position: absolute; right: 26px; top: 38px; font-size: 5.2rem; color: #84baff; }
@@ -851,6 +853,7 @@ a.github-tile:hover { z-index: 1; transform: translateY(-3px); border-color: rgb
   .tile-store { grid-column: 3 / span 2; grid-row: 4; }
   .tile-insurance { grid-column: 1 / span 2; grid-row: 5; }
   .tile-spam { grid-column: 3 / span 2; grid-row: 5; }
+  .tile-vision { grid-column: 1 / span 2; grid-row: 6; }
 }
 
 @media (min-width: 1800px) {
