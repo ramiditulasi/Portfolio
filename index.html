@@ -437,7 +437,7 @@
 
         <!-- Project Filter Buttons -->
         <div class="filter-tabs" id="projects-filter">
-          <button class="filter-btn active" data-filter="all">All Projects (6)</button>
+          <button class="filter-btn active" data-filter="all">All Projects (7)</button>
           <button class="filter-btn" data-filter="ml">Machine Learning &amp; AI</button>
           <button class="filter-btn" data-filter="data">Data Analytics &amp; BI</button>
           <button class="filter-btn" data-filter="app">Web &amp; Mobile Apps</button>
@@ -457,8 +457,8 @@
             <div class="project-card-body">
               <h3 class="project-title">Credit Card Fraud Detection using ML Classification</h3>
               <p class="project-desc">
-                An end-to-end fraud detection machine learning workflow engineered to handle severe class imbalance,
-                remove duplicates, and serve real-time predictions via a robust FastAPI microservice.
+                An end-to-end fraud detection workflow on 283K transactions, built to handle severe class imbalance,
+                compare models against a baseline, tune the decision threshold, and serve predictions via FastAPI and a browser UI.
               </p>
 
               <div class="project-highlights">
@@ -473,6 +473,10 @@
                 <div class="highlight-item">
                   <i class="fa-solid fa-check-circle text-accent"></i>
                   <span>Developed and tested a <strong>FastAPI backend</strong> serving instant prediction with 100% HTTP 200 test passes.</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle text-accent"></i>
+                  <span>Logistic Regression reached <strong>0.74 cross-validated average precision</strong> (vs 0.002 baseline) and <strong>87% fraud recall</strong>, with threshold analysis for precision/recall trade-offs.</span>
                 </div>
               </div>
 
@@ -490,7 +494,7 @@
               <button class="btn btn-outline btn-sm view-details-btn" data-modal="modal-fraud">
                 <i class="fa-solid fa-circle-info"></i> View Details
               </button>
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+              <a href="https://github.com/ramiditulasi/Credit-Card-Fraud-Detection" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
                 <i class="fa-brands fa-github"></i> Repository
               </a>
             </div>
@@ -731,6 +735,52 @@
                 <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
               </a>
               <a href="https://github.com/ramiditulasi/ONLINE-RETAIL-Business-" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                <i class="fa-brands fa-github"></i> Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- PROJECT 07: Medical Insurance Charge Estimator -->
+          <article class="project-card glass-panel" data-category="ml">
+            <div class="project-card-header">
+              <div class="project-type-badge ml-type">
+                <i class="fa-solid fa-chart-line"></i> Machine Learning Regression
+              </div>
+              <span class="project-num">07</span>
+            </div>
+
+            <div class="project-card-body">
+              <h3 class="project-title">Medical Insurance Charge Estimator</h3>
+              <p class="project-desc">
+                A regression pipeline that predicts medical insurance charges, from SQL ingestion and EDA through model tuning, a FastAPI service and a browser UI.
+              </p>
+
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle text-accent"></i>
+                  <span>Tuned <strong>HistGradientBoosting</strong> with interaction features: <strong>R&sup2; 0.925</strong> and MAE &asymp; 1,022 vs 8,141 for a median baseline.</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle text-accent"></i>
+                  <span>Data-quality checks, EDA, leakage tests and segment-level error analysis, documented in a model card.</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle text-accent"></i>
+                  <span><strong>FastAPI service</strong> with browser UI, backed by <strong>24 pytest tests</strong>.</span>
+                </div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">scikit-learn</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">pytest</span>
+              </div>
+            </div>
+
+            <div class="project-card-footer">
+              <a href="https://github.com/ramiditulasi/Medical-Insurance-Charge-Estimator" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
                 <i class="fa-brands fa-github"></i> Repository
               </a>
             </div>

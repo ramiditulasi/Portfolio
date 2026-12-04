@@ -12,8 +12,8 @@ const profile = {
 const projects = [
   {
     number: '01', category: 'Machine Learning', title: 'Credit Card Fraud Detection',
-    description: 'Built an end-to-end classification workflow, removed 1,081 duplicate records, and split data into training, validation, and test sets before serving predictions with FastAPI.',
-    tags: ['Python', 'Machine Learning', 'FastAPI', 'pandas', 'NumPy'],
+    description: 'Built an end-to-end fraud classifier on 283K transactions, removing 1,081 duplicates and using a leakage-safe train/validation/test split. Logistic Regression reached 0.74 cross-validated average precision (vs 0.002 baseline) and 87% fraud recall, with threshold analysis for precision/recall trade-offs, served through FastAPI and a browser prediction UI.',
+    tags: ['Python', 'scikit-learn', 'FastAPI', 'pandas', 'NumPy'],
     repositoryUrl: 'https://github.com/ramiditulasi/Credit-Card-Fraud-Detection',
   },
   {
@@ -46,6 +46,12 @@ const projects = [
     tags: ['Next.js', 'NestJS', 'TypeScript', 'Supabase', 'Nodemailer'],
     repositoryUrl: 'https://github.com/ramiditulasi/ONLINE-RETAIL-Business-',
     liveUrl: 'https://gentry-shop.vercel.app/admin/orders',
+  },
+  {
+    number: '07', category: 'Machine Learning Regression', title: 'Medical Insurance Charge Estimator',
+    description: 'Built a regression pipeline to predict medical insurance charges: SQL ingestion and data-quality checks, EDA, interaction features, and a tuned HistGradientBoosting model that reached R² 0.925 and MAE ≈ 1,022 (vs 8,141 for a median baseline). Served via FastAPI with a browser UI and covered by 24 pytest tests.',
+    tags: ['Python', 'scikit-learn', 'FastAPI', 'SQL', 'pytest'],
+    repositoryUrl: 'https://github.com/ramiditulasi/Medical-Insurance-Charge-Estimator',
   },
 ];
 
@@ -134,12 +140,13 @@ export function HomePage() {
       <section className="github-layout github-embedded" id="github" aria-labelledby="github-title">
         <div className="github-dashboard"><header className="github-header"><div><p className="section-kicker">Developer profile</p><h2 id="github-title">GitHub<span>.</span></h2><p>Code, experiments, and projects by {profile.name}.</p></div><a className="button button-primary" href={profile.github} target="_blank" rel="noreferrer">Visit my GitHub <span>↗</span></a></header>
           <div className="github-tiles" aria-label="GitHub projects">
-            <a className="github-tile tile-fraud" href="https://github.com/ramiditulasi/Credit-Card-Fraud-Detection" target="_blank" rel="noreferrer"><span className="tile-index">01 / MACHINE LEARNING</span><span className="tile-art art-orbit" aria-hidden="true">◎</span><strong>Credit Card<br/>Fraud Detection</strong><span className="tile-tags">Python · FastAPI · ML</span><span className="tile-arrow">↗</span></a>
+            <a className="github-tile tile-fraud" href="https://github.com/ramiditulasi/Credit-Card-Fraud-Detection" target="_blank" rel="noreferrer"><span className="tile-index">01 / MACHINE LEARNING</span><span className="tile-art art-orbit" aria-hidden="true">◎</span><strong>Credit Card<br/>Fraud Detection</strong><span className="tile-tags">Python · scikit-learn · FastAPI</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-retail" href="https://github.com/ramiditulasi/ONLINE-RETAIL-Business-and-Analytics" target="_blank" rel="noreferrer"><span className="tile-index">02 / DATA ANALYTICS</span><span className="tile-art art-chart" aria-hidden="true"><b/><b/><b/><b/><b/><b/></span><strong>Online Retail<br/>Analytics &amp; RFM</strong><span className="tile-tags">SQL · Python · Power BI</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-donation" href="#projects"><span className="tile-index">03 / ANDROID &amp; CLOUD</span><span className="tile-art art-pin" aria-hidden="true">⌖</span><strong>Surplus Food<br/>Donation App</strong><span className="tile-tags">Java · Firebase · Maps</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-health" href="https://github.com/AdvaithMahendrakar12/ai-healthcare-system-" target="_blank" rel="noreferrer"><span className="tile-index">04 / HEALTHCARE AI</span><span className="tile-art art-cross" aria-hidden="true">＋</span><strong>Medical Image Detection<br/>&amp; NLP Chatbot</strong><span className="tile-tags">Python · Flask · NLP</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-devtrack" href="https://github.com/ramiditulasi/devtrack" target="_blank" rel="noreferrer"><span className="tile-index">05 / PRODUCTIVITY</span><span className="tile-art art-devtrack" aria-hidden="true">✓</span><strong>DevTrack<br/>Task Manager</strong><span className="tile-tags">TypeScript · Email Reminders</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-store" href="https://github.com/ramiditulasi/ONLINE-RETAIL-Business-" target="_blank" rel="noreferrer"><span className="tile-index">06 / E-COMMERCE</span><span className="tile-art art-store" aria-hidden="true">🛍</span><strong>E-Commerce Men’s<br/>Online Shopping Store</strong><span className="tile-tags">Next.js · NestJS · Supabase</span><span className="tile-arrow">↗</span></a>
+            <a className="github-tile tile-insurance" href="https://github.com/ramiditulasi/Medical-Insurance-Charge-Estimator" target="_blank" rel="noreferrer"><span className="tile-index">07 / ML REGRESSION</span><span className="tile-art art-insurance" aria-hidden="true">📈</span><strong>Medical Insurance<br/>Charge Estimator</strong><span className="tile-tags">Python · FastAPI · scikit-learn</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-profile" href={profile.github} target="_blank" rel="noreferrer"><span className="tile-index">PROFILE</span><span className="github-mark" aria-hidden="true">◉</span><strong>Browse repositories<br/>and source code</strong><span className="tile-tags">github.com/ramiditulasi</span><span className="tile-arrow">↗</span></a>
             <div className="github-tile tile-languages"><span className="tile-index">TOOLKIT</span><strong>Languages &amp; tools</strong><div className="language-chips">{['Python','Java','JavaScript','SQL','React','FastAPI','Firebase','Power BI'].map((tool) => <span key={tool}>{tool}</span>)}</div></div>
           </div>

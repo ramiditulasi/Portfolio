@@ -620,6 +620,8 @@ a.github-tile:hover { z-index: 1; transform: translateY(-3px); border-color: rgb
 .tile-devtrack { grid-column: span 2; background: radial-gradient(circle at 82% 24%, #397f65, transparent 38%), linear-gradient(140deg, #183b35, #14171a 72%); }
 .tile-store { grid-column: span 2; background: radial-gradient(circle at 82% 25%, #e0568f, transparent 37%), linear-gradient(140deg, #4a1c3a, #15151d 72%); }
 .art-store { top: 24px; right: 38px; font-size: 6.5rem; line-height: 1; }
+.tile-insurance { grid-column: span 2; background: radial-gradient(circle at 82% 25%, #3d8fd1, transparent 37%), linear-gradient(140deg, #173456, #15151d 72%); }
+.art-insurance { top: 24px; right: 38px; font-size: 6.5rem; line-height: 1; }
 .art-devtrack { top: 24px; right: 28px; color: #9bf0bf; font-size: 6rem; font-weight: 800; line-height: 1; }
 .tile-profile { grid-column: span 2; background: linear-gradient(125deg, #193252, #11151c 78%); }
 .github-mark { position: absolute; right: 26px; top: 38px; font-size: 5.2rem; color: #84baff; }
@@ -845,6 +847,7 @@ a.github-tile:hover { z-index: 1; transform: translateY(-3px); border-color: rgb
   .tile-languages { grid-column: 4; grid-row: 3; }
   .tile-devtrack { grid-column: 1 / span 2; grid-row: 4; }
   .tile-store { grid-column: 3 / span 2; grid-row: 4; }
+  .tile-insurance { grid-column: 1 / span 4; grid-row: 5; }
 }
 
 @media (min-width: 1800px) {
