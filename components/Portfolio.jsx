@@ -53,6 +53,12 @@ const projects = [
     tags: ['Python', 'scikit-learn', 'FastAPI', 'SQL', 'pytest'],
     repositoryUrl: 'https://github.com/ramiditulasi/Medical-Insurance-Charge-Estimator',
   },
+  {
+    number: '08', category: 'NLP Text Classification', title: 'SMS Spam Detector',
+    description: 'Built an end-to-end spam classifier on 5,572 SMS messages with SQL ingestion, a leakage-safe grouped split, and comparisons of classical, neural, and DistilBERT models. The chosen TF-IDF LinearSVC scored 0.98 precision and recall on held-out data, with a human-review band, a FastAPI service and web UI, and 26 tests.',
+    tags: ['Python', 'NLP', 'scikit-learn', 'FastAPI', 'TF-IDF'],
+    repositoryUrl: 'https://github.com/ramiditulasi/SMS-Spam-Detector',
+  },
 ];
 
 function AppLink({ to, children, ...props }) {
@@ -147,6 +153,7 @@ export function HomePage() {
             <a className="github-tile tile-devtrack" href="https://github.com/ramiditulasi/devtrack" target="_blank" rel="noreferrer"><span className="tile-index">05 / PRODUCTIVITY</span><span className="tile-art art-devtrack" aria-hidden="true">✓</span><strong>DevTrack<br/>Task Manager</strong><span className="tile-tags">TypeScript · Email Reminders</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-store" href="https://github.com/ramiditulasi/ONLINE-RETAIL-Business-" target="_blank" rel="noreferrer"><span className="tile-index">06 / E-COMMERCE</span><span className="tile-art art-store" aria-hidden="true">🛍</span><strong>E-Commerce Men’s<br/>Online Shopping Store</strong><span className="tile-tags">Next.js · NestJS · Supabase</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-insurance" href="https://github.com/ramiditulasi/Medical-Insurance-Charge-Estimator" target="_blank" rel="noreferrer"><span className="tile-index">07 / ML REGRESSION</span><span className="tile-art art-insurance" aria-hidden="true">📈</span><strong>Medical Insurance<br/>Charge Estimator</strong><span className="tile-tags">Python · FastAPI · scikit-learn</span><span className="tile-arrow">↗</span></a>
+            <a className="github-tile tile-spam" href="https://github.com/ramiditulasi/SMS-Spam-Detector" target="_blank" rel="noreferrer"><span className="tile-index">08 / NLP</span><span className="tile-art art-spam" aria-hidden="true">✉</span><strong>SMS Spam<br/>Detector</strong><span className="tile-tags">Python · NLP · FastAPI</span><span className="tile-arrow">↗</span></a>
             <a className="github-tile tile-profile" href={profile.github} target="_blank" rel="noreferrer"><span className="tile-index">PROFILE</span><span className="github-mark" aria-hidden="true">◉</span><strong>Browse repositories<br/>and source code</strong><span className="tile-tags">github.com/ramiditulasi</span><span className="tile-arrow">↗</span></a>
             <div className="github-tile tile-languages"><span className="tile-index">TOOLKIT</span><strong>Languages &amp; tools</strong><div className="language-chips">{['Python','Java','JavaScript','SQL','React','FastAPI','Firebase','Power BI'].map((tool) => <span key={tool}>{tool}</span>)}</div></div>
           </div>
