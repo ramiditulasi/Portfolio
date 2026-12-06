@@ -269,6 +269,9 @@
     <a href="index.html" class="btn btn-back">
       <i class="fa-solid fa-arrow-left"></i> Back to Portfolio
     </a>
+    <a href="Tulasi_Reddy_Ramidi_Resume.pdf" download class="btn btn-print">
+      <i class="fa-solid fa-download"></i> Download PDF
+    </a>
     <button onclick="window.print()" class="btn btn-print">
       <i class="fa-solid fa-print"></i> Print / Save as PDF
     </button>
@@ -288,7 +291,7 @@
         <span class="separator">|</span>
         <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
         <span class="separator">|</span>
-        <a href="https://github.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+        <a href="https://github.com/ramiditulasi" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
       </div>
     </header>
 
@@ -296,9 +299,9 @@
     <section class="resume-section">
       <h2 class="section-title">Professional Summary</h2>
       <p class="summary-text">
-        B.Tech Information Technology fresher (2026 batch) seeking Software Engineer / Data Analyst roles.
-        Skilled in Java, Python, SQL, and full-stack web development, with hands-on projects in machine
-        learning, data analytics, and Android development. AWS Academy and UiPath certified.
+        B.Tech Information Technology fresher (2026 batch) seeking Software Engineer / Machine Learning roles.
+        Skilled in Python, Java, SQL, and full-stack development with Next.js, NestJS, and FastAPI, with
+        hands-on projects in machine learning, NLP, and healthcare AI. AWS Academy and UiPath certified.
       </p>
     </section>
 
@@ -333,11 +336,12 @@
     <section class="resume-section">
       <h2 class="section-title">Technical Skills</h2>
       <ul class="skills-list">
-        <li><span class="skill-cat">Languages:</span> Java, Python, JavaScript, SQL</li>
-        <li><span class="skill-cat">Core Concepts:</span> Object-Oriented Programming (OOP), DBMS, Data Structures through Java</li>
-        <li><span class="skill-cat">Web &amp; Databases:</span> React.js, Node.js, Express.js, HTML, CSS, SQL, MySQL, Firebase</li>
-        <li><span class="skill-cat">Data &amp; ML:</span> Power BI, Excel, pandas, NumPy, NLP, Machine Learning Classification, RFM Analysis</li>
-        <li><span class="skill-cat">Cloud &amp; Tools:</span> AWS (Cloud Foundations), UiPath (RPA), Git, GitHub, VS Code, JupyterLab, Android Studio</li>
+        <li><span class="skill-cat">Languages:</span> Python, Java, JavaScript, SQL</li>
+        <li><span class="skill-cat">Web &amp; Backend:</span> Next.js, NestJS, React.js, Node.js, Express.js, FastAPI, REST APIs, Supabase, Nodemailer</li>
+        <li><span class="skill-cat">Databases:</span> SQL, MySQL, DBMS</li>
+        <li><span class="skill-cat">ML &amp; NLP:</span> scikit-learn, pandas, NumPy, NLP, Regression &amp; Classification</li>
+        <li><span class="skill-cat">Tools &amp; Testing:</span> pytest, Git, GitHub, VS Code, JupyterLab, AWS</li>
+        <li><span class="skill-cat">Core Concepts:</span> Data Structures through Java, OOP, Web Development</li>
       </ul>
     </section>
 
@@ -345,48 +349,45 @@
     <section class="resume-section">
       <h2 class="section-title">Projects</h2>
 
-      <!-- Project 1 -->
-      <article class="project-item">
+            <article class="project-item">
         <div class="project-header">
-          <span class="project-title-text">Credit Card Fraud Detection using Machine Learning Classification</span>
-          <span class="project-tech"> | Python, Machine Learning, FastAPI</span>
+          <span class="project-title-text">E-Commerce Men&rsquo;s Online Shopping Store</span>
+          <span class="project-tech"> | Next.js, NestJS, TypeScript, Supabase, Nodemailer</span>
         </div>
         <ul class="bullet-list">
-          <li>Built an end-to-end fraud classification workflow, removing <strong>1,081 duplicate records</strong> during preprocessing.</li>
-          <li>Split data into training, validation, and test sets (<strong>170,235 / 56,745 / 56,746 records</strong>) for reliable evaluation.</li>
-          <li>Developed and tested a <strong>FastAPI backend</strong> to serve predictions, with <strong>HTTP 200 responses</strong> on API tests.</li>
+          <li>Built a full-stack menswear store with a customer portal and an admin panel.</li>
+          <li>Implemented <strong>Supabase authentication</strong> with email verification and <strong>stock-safe checkout</strong> that prevents overselling.</li>
+          <li>Added live order tracking and email notifications for every order update.</li>
         </ul>
       </article>
 
-      <!-- Project 2 -->
       <article class="project-item">
         <div class="project-header">
-          <span class="project-title-text">Online Retail Business Analytics</span>
-          <span class="project-tech"> | Python, pandas, NumPy, MySQL, Power BI, Excel</span>
+          <span class="project-title-text">Medical Insurance Charge Estimator</span>
+          <span class="project-tech"> | Python, scikit-learn, FastAPI, SQL, pytest</span>
         </div>
         <ul class="bullet-list">
-          <li>Analyzed <strong>541,909 retail invoice records</strong> (Dec 2010&ndash;Dec 2011) to uncover sales, product, country, and customer trends.</li>
-          <li>Performed SQL and Python EDA and data cleaning; built reports and <strong>Power BI dashboards</strong> for monthly sales and product/country performance.</li>
-          <li>Applied <strong>RFM analysis</strong> to segment customers by recency, frequency, and monetary value.</li>
+          <li>Built a regression pipeline with SQL ingestion, data-quality checks, EDA, and interaction features.</li>
+          <li>Tuned a <strong>HistGradientBoosting</strong> model to <strong>R&sup2; 0.925</strong> and MAE &asymp; 1,022 (vs 8,141 for a median baseline).</li>
+          <li>Served predictions via <strong>FastAPI</strong> with a browser UI, covered by <strong>24 pytest tests</strong>.</li>
         </ul>
       </article>
 
-      <!-- Project 3 -->
       <article class="project-item">
         <div class="project-header">
-          <span class="project-title-text">Food Donation App</span>
-          <span class="project-tech"> | Android, Java, XML, Firebase, Google Maps API</span>
+          <span class="project-title-text">SMS Spam Detector</span>
+          <span class="project-tech"> | Python, NLP, scikit-learn, FastAPI, TF-IDF</span>
         </div>
         <ul class="bullet-list">
-          <li>Developed an Android app connecting surplus-food donors with recipients to reduce food waste.</li>
-          <li>Implemented <strong>Firebase authentication</strong>, real-time donation listings, and <strong>Google Maps API</strong> location-based routing.</li>
+          <li>Built a spam classifier on <strong>5,572 SMS messages</strong> with SQL ingestion and a leakage-safe grouped split.</li>
+          <li>Compared classical, neural, and <strong>DistilBERT</strong> models; the chosen TF-IDF LinearSVC scored <strong>0.98 precision and recall</strong>.</li>
+          <li>Shipped a FastAPI service and web UI with a human-review band, backed by 26 tests.</li>
         </ul>
       </article>
 
-      <!-- Project 4 -->
       <article class="project-item">
         <div class="project-header">
-          <span class="project-title-text">Medical Image Detection &amp; NLP Chatbot</span>
+          <span class="project-title-text">Healthcare AI: Medical Image Detection &amp; NLP Chatbot</span>
           <span class="project-tech"> | Python, Flask, Machine Learning</span>
         </div>
         <ul class="bullet-list">
