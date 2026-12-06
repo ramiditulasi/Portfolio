@@ -6,7 +6,7 @@ A sleek, modern, high-performance portfolio website and printable ATS-friendly r
 
 ## 🌟 Highlights & Key Features
 
-- **"Open to Work" Fresher Branding**: Prominently highlights availability for immediate full-time / graduate roles, B.Tech 2026 batch, and willingness to relocate across tech hubs (Hyderabad, Bengaluru, Pune, NCR, etc.).
+- **"Open to Work" Fresher Branding**: Prominently highlights availability for immediate full-time / graduate roles, B.Tech 2026 batch, and open to remote roles or on-site/hybrid work in Hyderabad.
 - **Modern Glassmorphic UI**: Built with responsive layouts, CSS variables, gradient accents, and subtle ambient glows.
 - **Dark / Light Mode**: Integrated theme toggle with persistence in `localStorage`.
 - **Dynamic Hero Typing Animation**: Automatically cycles through key engineering capabilities.
