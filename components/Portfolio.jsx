@@ -5,7 +5,7 @@ const profile = {
   github: 'https://github.com/ramiditulasi',
   email: 'ramiditulasi@gmail.com',
   phone: '+91 88853 36249',
-  linkedin: 'https://www.linkedin.com/iqn/tulasi-reddy-ramidi-58800a301/',
+  linkedin: 'https://www.linkedin.com/in/tulasi-reddy-ramidi-58800a301/',
   location: 'Hyderabad, India',
 };
 
