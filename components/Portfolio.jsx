@@ -140,7 +140,7 @@ export function HomePage() {
           <h1 id="intro-title">Namaste <span className="lightning" aria-hidden="true">⚡</span></h1>
           <p className="person-name">{profile.name}</p><p className="role">Software Engineer</p>
           <p className="intro">I build practical web and AI applications, from full-stack tools to machine learning projects.</p>
-          <div className="hero-actions"><a className="button button-primary" href="#projects">View Projects <span>→</span></a><a className="button button-secondary" href="#contact">Get in touch</a></div>
+          <div className="hero-actions"><a className="button button-primary" href="#projects">View Projects <span>→</span></a><a className="button button-secondary" href="/Tulasi_Reddy_Ramidi_Resume.pdf" target="_blank" rel="noreferrer">Resume <span>↗</span></a><a className="button button-secondary" href="#contact">Get in touch</a></div>
         </div>
       </section>
 
